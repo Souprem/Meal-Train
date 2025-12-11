@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		96912B302EEA023C00B192C7 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 96912B2F2EEA023C00B192C7 /* FirebaseAuth */; };
+		96912B322EEA023C00B192C7 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 96912B312EEA023C00B192C7 /* FirebaseFirestore */; };
+		96912B5D2EEA703B00B192C7 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 96912B5C2EEA703B00B192C7 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		96912AFF2EE9FE5100B192C7 /* Meal Train.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Meal Train.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +42,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				96912B302EEA023C00B192C7 /* FirebaseAuth in Frameworks */,
+				96912B322EEA023C00B192C7 /* FirebaseFirestore in Frameworks */,
+				96912B5D2EEA703B00B192C7 /* FirebaseStorage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,6 +55,7 @@
 			isa = PBXGroup;
 			children = (
 				96912B012EE9FE5100B192C7 /* Meal Train */,
+				96912B5B2EEA703B00B192C7 /* Frameworks */,
 				96912B002EE9FE5100B192C7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +66,13 @@
 				96912AFF2EE9FE5100B192C7 /* Meal Train.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		96912B5B2EEA703B00B192C7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -78,6 +95,9 @@
 			);
 			name = "Meal Train";
 			packageProductDependencies = (
+				96912B2F2EEA023C00B192C7 /* FirebaseAuth */,
+				96912B312EEA023C00B192C7 /* FirebaseFirestore */,
+				96912B5C2EEA703B00B192C7 /* FirebaseStorage */,
 			);
 			productName = "Meal Train";
 			productReference = 96912AFF2EE9FE5100B192C7 /* Meal Train.app */;
@@ -107,6 +127,9 @@
 			);
 			mainGroup = 96912AF62EE9FE5100B192C7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				96912B2E2EEA023C00B192C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 96912B002EE9FE5100B192C7 /* Products */;
 			projectDirPath = "";
@@ -150,7 +173,6 @@
 				INFOPLIST_FILE = "Meal Train/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -178,7 +200,6 @@
 				INFOPLIST_FILE = "Meal Train/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -337,6 +358,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		96912B2E2EEA023C00B192C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		96912B2F2EEA023C00B192C7 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 96912B2E2EEA023C00B192C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		96912B312EEA023C00B192C7 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 96912B2E2EEA023C00B192C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		96912B5C2EEA703B00B192C7 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 96912B2E2EEA023C00B192C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 96912AF72EE9FE5100B192C7 /* Project object */;
 }
